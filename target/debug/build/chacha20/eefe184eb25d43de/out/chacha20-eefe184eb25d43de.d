@@ -1,0 +1,10 @@
+C:\Users\Swettaa\Rust_cargo\guessing_game\target\debug\build\chacha20/eefe184eb25d43de\out\chacha20-eefe184eb25d43de.d: C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\lib.rs C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\variants.rs C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends.rs C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\rng.rs C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\../README.md C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\neon.rs
+
+C:\Users\Swettaa\Rust_cargo\guessing_game\target\debug\build\chacha20/eefe184eb25d43de\out\libchacha20-eefe184eb25d43de.rmeta: C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\lib.rs C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\variants.rs C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends.rs C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\rng.rs C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\../README.md C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\neon.rs
+
+C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\lib.rs:
+C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\variants.rs:
+C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends.rs:
+C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\rng.rs:
+C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\../README.md:
+C:\Users\Swettaa\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\chacha20-0.10.2\src\backends\neon.rs:
